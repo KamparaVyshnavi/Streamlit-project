@@ -39,3 +39,13 @@ def run_replay(csv_path: str, speed: float = 1.0):
 
         # small sleep to keep console readable
         time.sleep(0.1)
+if __name__ == "__main__":
+    import sys
+
+    if len(sys.argv) < 2:
+        print("Usage: python -m TickStore_1.tickloop <csv_path>")
+        sys.exit(1)
+
+    csv_path = sys.argv[1]
+    run_replay(csv_path)
+   
